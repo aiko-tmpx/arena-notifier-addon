@@ -2,7 +2,7 @@
 ## Title: |cffA330C9Aiko|r Arena Notifier
 ## Notes: Visual indicator for PvP queue pops
 ## Author: Aiko
-## Version: 1.0.1
+## Version: 1.0.2
 ## X-Curse-Project-ID: 1778990
 ## X-Website: https://github.com/aiko-tmpx/arena-notifier-addon
 
