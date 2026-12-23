@@ -1,5 +1,5 @@
-## Interface: 120105
-## Title: AikoArenaNotifier
+## Interface: 120105, 16001
+## Title: |cffA330C9Aiko|r Arena Notifier
 ## Notes: Visual indicator for PvP queue pops
 ## Author: Aiko
 ## Version: 1.0.1

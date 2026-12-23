@@ -73,7 +73,7 @@ frame:SetScript("OnEvent", function(self, event, ...)
         TriggerPop(DISPLAY_DURATION)
     elseif event == "UPDATE_BATTLEFIELD_STATUS" then
         local isConfirm = false
-        local maxID = (GetMaxBattlefieldID and GetMaxBattlefieldID()) or 0
+        local maxID = (GetMaxBattlefieldID and GetMaxBattlefieldID()) or MAX_BATTLEFIELD_QUEUES or 0
         for i = 1, maxID do
             if GetBattlefieldStatus(i) == "confirm" then
                 isConfirm = true
